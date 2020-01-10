@@ -1,4 +1,4 @@
-# Python Data Science Courses - Wiki
+# Python Data Science Courses Wiki - Dependencies
 ## Dependencies
 
 [Anaconda 3.7](https://www.anaconda.com/distribution/)
