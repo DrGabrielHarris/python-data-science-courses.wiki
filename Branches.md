@@ -1,6 +1,6 @@
 # Python Data Science Courses Wiki - Branch Info
 <div class="alert">
-  This article is a stub.
+  <p>This article is a stub.</p>
 </div>
 ## Branches description:
 Master: This is the main "stable" branch.
