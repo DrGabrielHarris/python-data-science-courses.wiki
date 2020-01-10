@@ -1,11 +1,6 @@
 # Python Data Science Courses Wiki - Home
 ### Learn full stack Data Science using Python
 
-## Dependencies
-
-[Anaconda 3.7](https://www.anaconda.com/distribution/)
-Ensure that you choose the 3.x version and *NOT* the 2.x version
-
 ## Contents
 
 ### Python
