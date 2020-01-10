@@ -1,6 +1,5 @@
 # Python Data Science Courses Wiki - Branch Info
 <div class="alert">
-  <span class="closebtn" onclick="this.parentElement.style.display='none';">&times;</span>
   This article is a stub.
 </div>
 ## Branches description:
